@@ -47,7 +47,7 @@ CrewCall kept the room change warning with **20% fewer agent calls** than the fu
 
 | Part | What we used |
 | --- | --- |
-| Interface | HTML, CSS and JavaScript, with SVG for the three characters |
+| Interface | HTML, CSS and JavaScript |
 | Server | JavaScript on Cloudflare Workers to run the agents and stream their progress |
 | Development and testing | Node.js to run CrewCall locally and check the answers and source lines |
 

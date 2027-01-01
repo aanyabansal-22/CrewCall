@@ -8,7 +8,6 @@ Content-Type: application/json
 
 {"mode":"auto","sample":3}
 ```
-
 Sample numbers start at zero, so `3` selects the fourth question. Keep the sample fixed and change `mode` to compare the same question across setups.
 
 | Mode | Who runs |

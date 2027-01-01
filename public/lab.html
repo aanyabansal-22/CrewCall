@@ -1,0 +1,36 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta name="description" content="Ask a question about your notes. Watch who finds the source, who answers and who checks it."><title>Ask a Question | Team TeraByte</title>
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="desk.css"><script src="light.js"></script><body class="workspace"><header class=top><a class=brand href="./"><i></i>Team TeraByte</a><nav id=nav aria-label="Main navigation"><a data-page="home" href="./"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10L12 3L21 10V21H15V14H9V21H3Z"/></svg>Home</a><a data-page="play" href="#play"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4H21V17H10L5 21V17H3Z M8 10H16"/></svg>Ask a Question</a><a data-page="bench" href="#bench"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10M12 20V4M20 20V14"/></svg>Compare Answers</a><a data-page="challenge" href="challenge.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4H18V10A6 6 0 0 1 6 10ZM6 6H2Q2 13 7 13M18 6H22Q22 13 17 13M12 16V20M7 21H17"/></svg>Beat the Crew</a></nav>
+<nav id="historyNav" aria-label="History navigation"><a data-page="history" href="#history"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5V11H9M12 7V12L15 14"/></svg>History</a></nav>
+<div class="headerTools"><button id="sideHistory" data-page="history" type="button" aria-label="Open history" title="History"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2 7M3 5V11H9M12 7V12L15 14"/></svg><span>History</span></button><a class="repo" aria-label="CrewCall on GitHub" title="View on GitHub" href="https://github.com/aanyabansal-22/CrewCall" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.16c-3.25.7-3.94-1.37-3.94-1.37-.53-1.34-1.3-1.69-1.3-1.69-1.05-.73.08-.7.08-.7 1.16.09 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.38.96.1-.75.41-1.26.75-1.55-2.6-.3-5.32-1.29-5.32-5.75 0-1.27.45-2.31 1.2-3.13-.12-.29-.52-1.47.12-3.08 0 0 .98-.32 3.2 1.19a11.06 11.06 0 0 1 5.83 0c2.22-1.5 3.2-1.19 3.2-1.19.64 1.61.24 2.79.12 3.08.75.82 1.2 1.86 1.2 3.13 0 4.47-2.73 5.45-5.33 5.74.42.36.79 1.07.79 2.16v3.16c0 .31.22.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a><button id="themeSwitch" type="button" role="switch" aria-label="Dark mode"></button></div></header><script src="menu.js"></script>
+<main><div class="simpleLab cleanLab">
+ <div class="sceneTitle labTitle"><div><h1 id="labTitle">Ask a Question</h1><p id="labIntro">Ask about your notes. See which agents help and why.</p></div><div class="faces" aria-hidden="true"></div></div>
+ <div id="labLayout">
+  <section class="labInput" aria-label="Question">
+   <form id="ask">
+    <label for="sampleChoices">Choose a question</label>
+    <select id="sampleChoices" class="questionSelect"></select>
+    <button type="button" class="secondary addNotes" id="addNotes">Ask with my notes · paste or upload TXT/MD</button>
+    <label id="geminiOption" class="geminiChoice" hidden><input id="useGemini" type="checkbox"> Use Gemini to rank note matches</label>
+    <small id="geminiHint" class="inputHint" hidden>On: Gemini ranks local matches. Off: CrewCall uses local search.</small>
+    <div id="ownFields" hidden>
+     <label for="q">Your question</label><textarea id="q" maxlength="240" rows="2" placeholder="Where is the workshop?"></textarea>
+     <label for="source">Your notes <small>(optional for calculations)</small></label>
+     <textarea id="source" maxlength="32000" rows="4" placeholder="Paste your notes here"></textarea>
+     <div class="localOptions"><label class="fileLabel">Attach TXT or MD<input id="file" type="file" accept=".txt,.md" aria-label="Attach a text file"></label><button type="button" id="useExample">Use workshop example</button></div>
+     <label class="privateChoice"><input type="checkbox" id="privateMode"> Process notes privately on this device</label>
+     <p class="inputHint" id="privacy">Notes are sent to the server. Avoid sensitive information.</p>
+     <div id="modelOption" hidden><button type="button" id="enable">Enable browser AI</button><small id="modelStatus"></small></div>
+    </div>
+    <p id="feedback" role="status" hidden></p>
+    <button class="primary" id="go">Get answer</button>
+   </form>
+  </section>
+  <section class="labOutput" aria-labelledby="resultTitle">
+   <div class="outputHead"><h2 id="resultTitle">Answer</h2><span id="runStatus" role="status"></span></div>
+   <div id="out" aria-live="polite"></div>
+  </section>
+ </div>
+</div>
+ <section id="history" class="labHistory" hidden><div class="outputHead"><h2>History</h2><button id="erase">Clear history</button></div><div id="logs">Your questions will appear here.</div></section>
+</div></main>
+<!-- site-footer --><div id=pet aria-hidden=true></div><script src="portraits.js"></script><script src="engine.js"></script><script src="app.js"></script></html>

@@ -1,0 +1,8 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/static",
+  "functions": {
+    "api/arena.js": {"maxDuration": 30}
+  }
+}

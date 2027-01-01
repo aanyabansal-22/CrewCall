@@ -1,0 +1,57 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta name="description" content="Ask a question about your notes. Watch who finds the source, who answers and who checks it."><title>Team TeraByte | One question. Who’s in?</title>
+<link rel="stylesheet" href="studio.css"><script src="light.js"></script><header class=top><a class=brand href="./"><i></i>Team TeraByte</a><nav id=nav aria-label="Main navigation"><a data-page="home" href="./"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10L12 3L21 10V21H15V14H9V21H3Z"/></svg>Home</a><a data-page="play" href="lab.html#play"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4H21V17H10L5 21V17H3Z M8 10H16"/></svg>Ask a Question</a><a data-page="bench" href="lab.html#bench"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V10M12 20V4M20 20V14"/></svg>Compare Answers</a><a data-page="challenge" href="challenge.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4H18V10A6 6 0 0 1 6 10ZM6 6H2Q2 13 7 13M18 6H22Q22 13 17 13M12 16V20M7 21H17"/></svg>Beat the Crew</a></nav><div class="headerTools"><a class="repo" aria-label="CrewCall on GitHub" title="View on GitHub" href="https://github.com/aanyabansal-22/CrewCall" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.16c-3.25.7-3.94-1.37-3.94-1.37-.53-1.34-1.3-1.69-1.3-1.69-1.05-.73.08-.7.08-.7 1.16.09 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.38.96.1-.75.41-1.26.75-1.55-2.6-.3-5.32-1.29-5.32-5.75 0-1.27.45-2.31 1.2-3.13-.12-.29-.52-1.47.12-3.08 0 0 .98-.32 3.2 1.19a11.06 11.06 0 0 1 5.83 0c2.22-1.5 3.2-1.19 3.2-1.19.64 1.61.24 2.79.12 3.08.75.82 1.2 1.86 1.2 3.13 0 4.47-2.73 5.45-5.33 5.74.42.36.79 1.07.79 2.16v3.16c0 .31.22.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg></a><button id="themeSwitch" type="button" role="switch" aria-label="Dark mode"></button></div></header><script src="menu.js"></script>
+<main>
+<section class="hero">
+ <div class="dispatch">
+  <h1>One question.<br><span>Who’s in?<svg viewBox="0 0 340 21" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M1 17Q138 -8 311 5Q340 7 337 11Q195 5 37 19Q0 24 1 17Z"/></svg></span></h1>
+  <p>Three AI agents. One question. Only the ones you need get to work. Try it with our notes.</p>
+  <a class="heroTry" href="#pitch">Try a sample question</a>
+ </div>
+ <div class="poster">
+ <svg class="doodles" viewBox="0 0 610 390" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5">
+ <path d="M65 35L47 15M55 46L23 40M81 26L78 9"/>
+ <path d="M554 348L579 359M543 364L553 384M565 332L596 328"/>
+ <path stroke-width="3" stroke-linejoin="round" fill="var(--yellow)" d="M580 21l-9 24-23 7 22 7 8 24 8-23 22-7-22-9zM33 290l-7 18-19 6 19 6 7 21 6-20 19-7-18-6z"/>
+ </svg>
+ <div class=art id=art></div>
+ </div>
+</section>
+<section class="featureShowcase" aria-labelledby="features-title">
+ <div class="featureHeading"><h2 id="features-title">Features</h2></div>
+ <div class="skills featureCards" aria-label="Explore how the crew works">
+  <button type="button" aria-label="Find the evidence. About the Researcher">
+   <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22M7 10h6"/></svg>
+   <span class="featureRole">Researcher</span>
+   <span class="skillTitle">Find the evidence</span>
+   <small>Search the notes and pass only the relevant lines to the Solver.</small>
+  </button>
+  <button type="button" aria-label="Call the right agents. About the Solver">
+   <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M14 2L4 14H11L10 22L20 9H13Z"/></svg>
+   <span class="featureRole">Solver</span>
+   <span class="skillTitle">Call the right agents</span>
+   <small>Simple questions need fewer agents. The crew adapts to the task.</small>
+  </button>
+  <button type="button" aria-label="Check before you trust. About the Critic">
+   <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M12 2L3 6Q3 18 12 22Q21 18 21 6ZM8 12L11 15L16 9"/></svg>
+   <span class="featureRole">Critic</span>
+   <span class="skillTitle">Check before you trust</span>
+   <small>Check claims against the notes and flag missing evidence or a changed room.</small>
+  </button>
+ </div>
+</section>
+<section class="demo" id="pitch" aria-labelledby="demo-title">
+ <div class="demoTop"><h2 id="demo-title">Try it with our <span>Pitch Notes</span></h2></div>
+ <div class="sheet">
+ <div class="samples" aria-label="Sample questions"><div class="sampleToolbar"><h3>Pick a question</h3><button id="noteBtn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3H15L20 8V21H4V3ZM14 3V9H20M8 13H16M8 17H13"/></svg>View sample notes</button></div><div id="quick"></div></div>
+ <div class="reply" aria-live="polite"><div class="replyTop"><h3 id="asked">Crew answer</h3><span id="stamp"></span></div>
+ <strong id="instant"></strong><p id="reason"></p><div id="roster"></div>
+ <div class="replyActions"><a id="routeLink" href="lab.html#bench">Compare this answer</a></div></div>
+ </div>
+
+</section>
+
+</main>
+
+<dialog id="notesDialog" aria-labelledby="notesTitle"><button class="dismiss" aria-label="Close notes" onclick="this.closest('dialog').close()">×</button><h2 id="notesTitle">Sample pitch notes</h2><ol id="noteLines"></ol></dialog>
+<dialog id="role" aria-labelledby="roleTitle"><div id="roleFace"></div><h2 id="roleTitle"></h2><p></p><button class="primary" onclick="this.closest('dialog').close()">Got it</button></dialog>
+<!-- site-footer --><div id=pet aria-hidden=true></div><script src="portraits.js"></script><script>document.getElementById("peek").innerHTML=[0,1,2].map(i=>portrait(i,true)).join("")</script><script src="crew.js"></script></html>

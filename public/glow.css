@@ -1,0 +1,18 @@
+:root{--spark:#ff876e}
+:is(.art button,.step){--spark:var(--c)}
+:is(a,button,summary,textarea,input):focus-visible{outline:3px solid var(--spark);outline-offset:4px;box-shadow:0 0 20px color-mix(in srgb,var(--spark) 29%,transparent)}
+#ask:focus-within{border-color:#b8adff;box-shadow:0 0 22px #978aff33}
+.art button:focus-visible{outline-color:var(--c)}
+#pet{box-shadow:0 2px #141421,0 0 12px var(--spark);z-index:40}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+.art button:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle 130px at var(--x,50%) var(--y,50%),#fff8db50,transparent);opacity:0;transition:opacity .2s;mix-blend-mode:screen}
+.hero .art button.lit{box-shadow:6px 6px #141421,0 0 0 2px #fff4dd,0 0 24px color-mix(in srgb,var(--spark) 60%,transparent)}
+.art button.lit:after{opacity:1}
+.art button b{z-index:1}
+:is(button,a,summary,.step){transition:box-shadow .18s,color .18s,text-shadow .18s,background-color .18s}
+:is(.cta,.primary,#attach,#modes button,#tools button,.step).lit{box-shadow:0 0 0 1px var(--spark),0 0 18px color-mix(in srgb,var(--spark) 33%,transparent);background-image:radial-gradient(circle 88px at var(--x) var(--y),#fff4df30,transparent)}
+.top #nav a.lit,.lit:is(a,summary,button):not(.art button,.primary,.cta,.step){color:#fff5e8;text-shadow:0 0 12px #ff9479aa}
+.top #nav a.lit svg{color:#ff8b75;filter:drop-shadow(0 0 5px #ff7c67aa)}
+#pet.engaged{transform:rotate(-9deg) scale(1.08)}
+}
+@media(prefers-reduced-motion:reduce){.art button:hover,.art button:focus-visible{translate:0;flex:1}.cta:hover{transform:none}#pet{display:none!important}}

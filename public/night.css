@@ -1,0 +1,19 @@
+footer.endpage{position:relative;isolation:isolate;overflow:hidden;align-items:center;border:0;padding-block:36px 110px;background:radial-gradient(ellipse at 55% 110%,#ec876e 0%,#855b99 27%,transparent 62%),linear-gradient(#1a1c36,#393463 65%,#735384)}
+.endpage .horizon{position:absolute;inset:auto 0 0;height:126px;background:url(roofs.svg) bottom center/100% 100%;z-index:-1}
+.endpage:before,.endpage:after{content:"";pointer-events:none;position:absolute;z-index:-2;inset:0;background:radial-gradient(circle at 11% 32%,#fff8c6 0 1px,transparent 1.5px) 0 0/123px 91px,radial-gradient(circle at 76% 64%,#cbc2fa 0 1px,transparent 1.4px) 0 0/179px 129px;opacity:.62}
+.endpage:after{background:radial-gradient(circle,#fff5dc 0 1px,transparent 1.5px) 0 0/211px 57px;animation:twinkle 3s ease-in-out infinite alternate}
+.endpage .moon{position:absolute;width:58px;aspect-ratio:1;border-radius:50%;top:10%;left:53%;box-shadow:-12px 9px 0 #ffdf98;transform:rotate(-18deg);filter:drop-shadow(0 0 14px #ffcf7655);z-index:-1}
+.moon:after,.moon:before{content:'✦';position:absolute;color:#ffdf98;top:25%;left:45%;font-size:22px}
+.moon:after{top:110%;left:130%;font-size:14px}
+.endpage .signature strong{font-size:clamp(36px,5.6vw,88px);color:#fff7dd;-webkit-text-stroke:1px #17152b;letter-spacing:-.065em;text-shadow:2px 3px #151427,4px 6px #ff775c,6px 9px #171729}
+.endpage #peek{transform:rotate(-2deg)}
+.endpage #peek svg:first-child{transform:rotate(-13deg)}
+.endpage #peek svg:last-child{transform:rotate(13deg)}
+footer.endpage nav{gap:12px 34px}
+footer.endpage nav a{display:flex;align-items:center;gap:10px;color:#fff9ed;font-size:16px;min-height:42px;text-shadow:1px 2px #1b1937}
+.endpage nav a:before{content:'✦';color:var(--star,#ff9578);transition:transform .25s}
+.endpage nav a:nth-child(2){--star:#c3acff}.endpage nav a:nth-child(3){--star:#ffd47a}.endpage nav a:last-child{--star:#8be3cf}
+.endpage nav a:hover:before{transform:scale(1.45) rotate(45deg)}
+@keyframes twinkle{from{opacity:.2}to{opacity:.95}}
+@media(max-width:900px){footer.endpage{justify-items:center;padding:28px 5% 98px;gap:28px}.endpage .moon{left:86%;width:34px}.endpage .horizon{height:92px;background-size:900px 100%}footer.endpage nav{width:auto;gap:3px 20px;grid-template-columns:auto auto}footer.endpage nav a{font-size:14px;gap:6px}.endpage .signature strong{font-size:clamp(34px,9vw,60px)}}
+@media(prefers-reduced-motion:reduce){.endpage:after{animation:none}}
